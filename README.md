@@ -47,3 +47,9 @@ The screenshots below show the game during development and demonstrate the final
 ### Game Over Screenshot
 
 ![Game Over Screenshot](screenshots/game-over.png)
+
+### 🎥 Video Demonstration
+
+Watch my one-minute walkthrough of the Falling Block Survival Game, where I demonstrate the gameplay, explain its features, and discuss how I developed it using C++ and raylib.
+
+[▶️ Watch the Gameplay Demo](https://www.youtube.com/watch?v=WGqW4NQeXCI)
