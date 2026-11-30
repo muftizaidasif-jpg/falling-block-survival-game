@@ -43,7 +43,7 @@ The screenshots below show the game during development and demonstrate the final
 
 ### Gameplay Screenshot
 
-![Gameplay Screenshot](screenshots/Screenshot 2026-11-29 193448.png)
+![Gameplay Screenshot](screenshots/gameplay.png)
 
 ### Game Over Screenshot
 
