@@ -36,3 +36,15 @@ The following technologies and programming concepts were used to develop this pr
 - **Object-Oriented Programming:** Used classes such as Player and FallingBlock to organize the game.
 - **File Handling:** Used to save and load the player's high score.
 - **Vectors:** Used to manage the falling blocks during gameplay.
+
+## 📸 Screenshots & Demo
+
+The screenshots below show the game during development and demonstrate the final gameplay experience. They highlight the game interface, player movement, falling obstacles, and score tracking.
+
+### Gameplay Screenshot
+
+![Gameplay Screenshot](screenshots/gameplay.png)
+
+### Game Over Screenshot
+
+![Game Over Screenshot](screenshots/game-over.png)
