@@ -1,4 +1,3 @@
-# falling-block-survival-game
 ## 🎮 Project Overview
 
 Falling Block Survival is a 2D arcade-style survival game developed using C++ and raylib. The objective is to survive for as long as possible while avoiding falling blocks. Players must move around the screen, avoid obstacles, and try to achieve the highest score possible. The game includes a lives system, score tracking, increasing difficulty, and a high-score feature that saves the player's best result. Additionally, shields can spawn which grant 5 seconds to use as immunity incase the user hits a block.
